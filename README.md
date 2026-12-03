@@ -14,6 +14,7 @@ The brand is warm, welcoming, and engaging. It is literary, not corporate. It is
 |---|---|
 | `README.md` | This file. Brand context, content + visual foundations, iconography notes. |
 | `SKILL.md` | Agent skill manifest. Makes this system invocable in Claude Code. |
+| `POSITIONING.md` | What the brand stands for and who it speaks to, with a dated record of how the thinking evolves. Starts with teaching AI as software (December 3, 2026). |
 | `colors_and_type.css` | All tokens: color vars, type vars, semantic classes, shadows, radii, easings. |
 | `assets/` | Logos, favicons, icon sprites, illustrations, hero images. |
 | `fonts/` | Local `.ttf`/`.woff2` files *(currently using Google Fonts CDN — see note below)*. |
